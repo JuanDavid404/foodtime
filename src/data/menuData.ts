@@ -1,0 +1,246 @@
+import type { FoodCategory, MenuItem, PromoOffer } from '../types/foodtime';
+
+export const HERO_BANNER_IMAGE = '/src/assets/images/hero_foodtime_feast_1796208659522.jpg';
+
+export const FOOD_CATEGORIES: { id: FoodCategory; label: string; tagline: string }[] = [
+  { id: 'CHIFA', label: 'Chifa', tagline: 'Fusión al wok de fuego alto' },
+  { id: 'CALDOS', label: 'Caldos', tagline: 'Reconfortantes y hechos a fuego lento' },
+  { id: 'POLLOS Y PARRILLAS', label: 'Pollos y Parrillas', tagline: 'Brasas doradas y cortes al carbón' },
+  { id: 'PLATOS CRIOLLOS', label: 'Platos Criollos', tagline: 'Clásicos peruanos con sazón de casa' },
+];
+
+export const MENU_ITEMS: MenuItem[] = [
+  // CHIFA
+  {
+    id: 'arroz-chaufa',
+    name: 'Arroz chaufa',
+    category: 'CHIFA',
+    shortDescription: 'Arroz salteado al wok con pollo trozado, huevo, cebolla china y sillao artesanal.',
+    fullDescription:
+      'Nuestro clásico chaufa preparado al instante en wok de acero a llama viva. Graneado perfecto con trozos jugosos de pollo, láminas de tortilla de huevo, ajonjolí tostado, kión fresco y abundante cebolla china.',
+    price: 22.0,
+    prepMinutes: 14,
+    image: '/src/assets/images/dish_chifa_chaufa_1796208658459.jpg',
+    ingredients: ['Arroz jazmín', 'Pollo en dados', 'Cebolla china', 'Sillao oscuro', 'Aceite de ajonjolí'],
+    popular: true,
+    spicyLevel: 'Sin picante',
+  },
+  {
+    id: 'tallarin-saltado',
+    name: 'Tallarín saltado',
+    category: 'CHIFA',
+    shortDescription: 'Fideos salteados al wok con carne, verduras orientales crujientes y salsa de ostión.',
+    fullDescription:
+      'Tallarines orientales salteados con lomo fino en tiras, brócoli tierno, col china, pimiento rojo, jolantao y reducción de salsa de ostión con aroma ahumado de wok.',
+    price: 25.0,
+    prepMinutes: 16,
+    image: '/src/assets/images/dish_tallarin_saltado_1796209261836.jpg',
+    ingredients: ['Fideo oriental', 'Lomo en tiras', 'Jolantao', 'Brócoli', 'Salsa de ostión'],
+    spicyLevel: 'Sin picante',
+  },
+  {
+    id: 'aeropuerto',
+    name: 'Aeropuerto',
+    category: 'CHIFA',
+    shortDescription: 'Generosa combinación de arroz chaufa, tallarín saltado, frejolito chino y wantán.',
+    fullDescription:
+      'El favorito de quienes buscan sabor completo. Fusiona nuestro arroz chaufa tradicional con tallarín saltado al wok, brotes frescos de frejol chino, pollo, chancho asado y coronado con wantanes crocantes.',
+    price: 28.0,
+    prepMinutes: 18,
+    image: '/src/assets/images/dish_aeropuerto_1796209262416.jpg',
+    ingredients: ['Arroz chaufa', 'Tallarín chino', 'Frejolito chino', 'Pollo y chancho', 'Wantán crocante'],
+    popular: true,
+    spicyLevel: 'Sin picante',
+  },
+  {
+    id: 'wantan-frito',
+    name: 'Wantán frito',
+    category: 'CHIFA',
+    shortDescription: '8 unidades doradas y crocantes rellenas de cerdo especiado, con salsa tamarindo.',
+    fullDescription:
+      'Masa artesanal delgada frita hasta alcanzar un dorado crujiente, rellena de carne molida sazonada con kión y cebolla china. Servido con nuestra clásica salsa dulce de tamarindo.',
+    price: 15.0,
+    prepMinutes: 10,
+    image: '/src/assets/images/dish_wantan_frito_1796209263631.jpg',
+    ingredients: ['Masa wantán', 'Cerdo sazonado', 'Kión', 'Salsa de tamarindo'],
+    spicyLevel: 'Sin picante',
+  },
+
+  // CALDOS
+  {
+    id: 'caldo-de-gallina',
+    name: 'Caldo de gallina',
+    category: 'CALDOS',
+    shortDescription: 'Concentrado dorado de gallina de corral con fideos, papa amarilla y huevo sancochado.',
+    fullDescription:
+      'Cocido lentamente durante horas con kión, apio y gallina seleccionada. Llega bien caliente con presa tierna, fideos largos, papa amarilla, huevo pasado, cebollita china y limón fresco.',
+    price: 21.0,
+    prepMinutes: 12,
+    image: '/src/assets/images/dish_caldo_gallina_1796208659476.jpg',
+    ingredients: ['Gallina de corral', 'Fideos', 'Papa amarilla', 'Huevo', 'Cebolla china y limón'],
+    popular: true,
+    spicyLevel: 'Suave',
+  },
+  {
+    id: 'sopa-criolla',
+    name: 'Sopa criolla',
+    category: 'CALDOS',
+    shortDescription: 'Caldo sustancioso con aderezo de ají panca, carne picada, cabello de ángel y leche.',
+    fullDescription:
+      'Receta tradicional limeña con base de ají panca, ajo, tomate y carne de res en trozos, ligada con fideos cabello de ángel, leche evaporada, huevo escalfado y pan tostado en cubos.',
+    price: 20.0,
+    prepMinutes: 14,
+    image: '/src/assets/images/dish_sopa_criolla_1796209264162.jpg',
+    ingredients: ['Carne de res', 'Cabello de ángel', 'Ají panca', 'Leche evaporada', 'Pan tostado'],
+    spicyLevel: 'Suave',
+  },
+  {
+    id: 'caldo-de-mote',
+    name: 'Caldo de mote',
+    category: 'CALDOS',
+    shortDescription: 'Caldo andino de maíz mote tierno con pecho de res, mondongo y hierbabuena fresca.',
+    fullDescription:
+      'Preparado desde temprano con maíz mote pelado de cocción suave, cortes de res y cerdo, papa blanca y aroma inconfundible de hierbabuena fresca. Acompañado con rocoto molido aparte.',
+    price: 22.0,
+    prepMinutes: 15,
+    image: '/src/assets/images/dish_caldo_mote_1796209414693.jpg',
+    ingredients: ['Maíz mote', 'Pecho de res', 'Hierbabuena', 'Cebolla china', 'Rocoto aparte'],
+    spicyLevel: 'Medio',
+  },
+
+  // POLLOS Y PARRILLAS
+  {
+    id: 'pollo-a-la-brasa',
+    name: 'Pollo a la brasa',
+    category: 'POLLOS Y PARRILLAS',
+    shortDescription: '1/4 de pollo jugoso macerado en especias peruanas con papas fritas y ensalada.',
+    fullDescription:
+      'Asado al carbón de algarrobo hasta lograr una piel dorada y crujiente manteniendo la jugosidad interior. Acompañado de papas fritas peruanas, ensalada fresca de estación y cremas de ají pollero.',
+    price: 26.0,
+    prepMinutes: 18,
+    image: '/src/assets/images/dish_pollo_brasa_1796208661338.jpg',
+    ingredients: ['1/4 Pollo a la brasa', 'Papas fritas', 'Ensalada fresca', 'Ají de la casa'],
+    popular: true,
+    spicyLevel: 'Suave',
+  },
+  {
+    id: 'pollo-broaster',
+    name: 'Pollo broaster',
+    category: 'POLLOS Y PARRILLAS',
+    shortDescription: 'Piezas extra crocantes marinadas en hierbas, servidas con papas fritas y tártara.',
+    fullDescription:
+      'Pollo marinado durante 12 horas en especias cítricas y empanizado con doble textura crocante. Se sirve recién frito con papas doradas, ensalada de col y cremas tradicionales.',
+    price: 23.0,
+    prepMinutes: 16,
+    image: '/src/assets/images/dish_pollo_broaster_1796209263793.jpg',
+    ingredients: ['Pollo crocante', 'Papas fritas', 'Ensalada de col', 'Salsa tártara y ají'],
+    spicyLevel: 'Sin picante',
+  },
+  {
+    id: 'parrilla-mixta',
+    name: 'Parrilla mixta',
+    category: 'POLLOS Y PARRILLAS',
+    shortDescription: 'Bife ancho, anticucho de corazón, chorizo artesanal y papas doradas al carbón.',
+    fullDescription:
+      'Selección parrillera al carbón pensada para disfrutar al máximo: corte de bife jugoso, dos brochetas de anticucho en ají panca, chorizo parrillero, papas doradas con orégano y chimichurri fresco.',
+    price: 48.0,
+    prepMinutes: 24,
+    image: '/src/assets/images/dish_parrilla_mixta_1796208661519.jpg',
+    ingredients: ['Bife a la parrilla', 'Anticucho', 'Chorizo artesanal', 'Papas doradas', 'Chimichurri'],
+    popular: true,
+    spicyLevel: 'Suave',
+  },
+
+  // PLATOS CRIOLLOS
+  {
+    id: 'lomo-saltado',
+    name: 'Lomo saltado',
+    category: 'PLATOS CRIOLLOS',
+    shortDescription: 'Lomo fino flameado al wok con cebolla morada, tomate, papas fritas y arroz blanco.',
+    fullDescription:
+      'Trozos de lomo fino sellados a fuego intenso con vinagre tinto, sillao, cebolla morada crocante, tomates jugosos y culantro fresco. Servido con papas amarillas fritas y arroz graneado.',
+    price: 34.0,
+    prepMinutes: 17,
+    image: '/src/assets/images/dish_lomo_saltado_1796208660998.jpg',
+    ingredients: ['Lomo fino de res', 'Cebolla morada', 'Tomate', 'Papas amarillas', 'Arroz blanco'],
+    popular: true,
+    spicyLevel: 'Sin picante',
+  },
+  {
+    id: 'aji-de-gallina',
+    name: 'Ají de gallina',
+    category: 'PLATOS CRIOLLOS',
+    shortDescription: 'Pechuga deshilachada en crema sedosa de ají amarillo, nueces, papa y arroz.',
+    fullDescription:
+      'Clásico limeño de textura aterciopelada preparado con ají amarillo licuado, pan remojado, queso parmesano y pecanas molidas. Coronado con aceituna botija y huevo sancochado sobre papa blanca.',
+    price: 26.0,
+    prepMinutes: 15,
+    image: '/src/assets/images/dish_aji_gallina_1796209266073.jpg',
+    ingredients: ['Pechuga deshilachada', 'Ají amarillo', 'Queso parmesano', 'Pecanas', 'Papa y arroz'],
+    spicyLevel: 'Suave',
+  },
+  {
+    id: 'tallarines-rojos',
+    name: 'Tallarines rojos',
+    category: 'PLATOS CRIOLLOS',
+    shortDescription: 'Pasta bañada en salsa criolla de tomate, hongos y laurel con presa de pollo.',
+    fullDescription:
+      'Tallarines al dente envueltos en un aderezo tradicional de tomate maduro, zanahoria, ají panca, hongos secos y hojas de laurel, acompañado de una jugosa presa de pollo guisada.',
+    price: 24.0,
+    prepMinutes: 16,
+    image: '/src/assets/images/dish_tallarines_rojos_1796209414013.jpg',
+    ingredients: ['Tallarines', 'Presa de pollo', 'Tomate y ají panca', 'Hongos y laurel', 'Queso rallado'],
+    spicyLevel: 'Sin picante',
+  },
+];
+
+export const PROMO_OFFERS: PromoOffer[] = [
+  {
+    id: 'promo-duo-brasa',
+    title: 'Dúo Brasa & Chaufa',
+    subtitle: 'Ideal para compartir',
+    servings: 'Para 2 personas',
+    description: '1/4 Pollo a la brasa + 1 Arroz chaufa clásico + Porción de wantán frito y cremas.',
+    originalPrice: 63.0,
+    promoPrice: 49.9,
+    discountPercent: 21,
+    discountLabel: 'Ahorras S/ 13.10',
+    rating: '4.9',
+    reviewsLabel: '(1.2k+)',
+    prepMinutes: 20,
+    image: '/src/assets/images/dish_pollo_brasa_1796208661338.jpg',
+    includedItems: ['1/4 Pollo a la brasa', 'Arroz chaufa', 'Wantán frito x4'],
+  },
+  {
+    id: 'promo-criollo-express',
+    title: 'Combo Lomo Express',
+    subtitle: 'Listo en menos de 20 min',
+    servings: 'Para 1 a 2 personas',
+    description: 'Lomo saltado tradicional acompañado de caldo ligero de cortesía y ají especial.',
+    originalPrice: 42.0,
+    promoPrice: 34.9,
+    discountPercent: 17,
+    discountLabel: 'Ahorras S/ 7.10',
+    rating: '4.8',
+    reviewsLabel: '(890+)',
+    prepMinutes: 17,
+    image: '/src/assets/images/dish_lomo_saltado_1796208660998.jpg',
+    includedItems: ['Lomo saltado completo', 'Porción extra de papas', 'Ají de la casa'],
+  },
+  {
+    id: 'promo-parrilla-amigos',
+    title: 'Festín a las Brasas',
+    subtitle: 'Para 2 a 3 personas',
+    servings: 'Para 2 a 3 personas',
+    description: 'Parrilla mixta completa con guarnición doble de papas doradas y chimichurri artesanal.',
+    originalPrice: 58.0,
+    promoPrice: 46.9,
+    discountPercent: 19,
+    discountLabel: 'Ahorras S/ 11.10',
+    rating: '4.9',
+    reviewsLabel: '(940+)',
+    prepMinutes: 24,
+    image: '/src/assets/images/dish_parrilla_mixta_1796208661519.jpg',
+    includedItems: ['Parrilla mixta', 'Doble papas doradas', '3 salsas artesanales'],
+  },
+];

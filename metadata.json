@@ -1,0 +1,6 @@
+{
+  "name": "FOODTIME",
+  "description": "Sistema inteligente de pedidos gastronómicos y seguimiento en tiempo real sin esperas innecesarias.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

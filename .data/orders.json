@@ -1,0 +1,231 @@
+[
+  {
+    "id": "ord_1796212094832_67w6o",
+    "code": "FT-7211",
+    "customerName": "Juan David",
+    "customerPhone": "665444635",
+    "deliveryMethod": "pickup",
+    "items": [
+      {
+        "itemId": "arroz-chaufa",
+        "name": "Arroz chaufa",
+        "category": "CHIFA",
+        "price": 22,
+        "quantity": 1,
+        "prepMinutes": 14,
+        "isPromo": false
+      }
+    ],
+    "subtotal": 22,
+    "deliveryFee": 0,
+    "total": 22,
+    "status": "received",
+    "estimatedMinutes": 14,
+    "prepStartedAt": null,
+    "prepTargetAt": null,
+    "createdAt": 1796212094832,
+    "updatedAt": 1796212094832,
+    "lastTimeChangeByAdminAt": null,
+    "history": [
+      {
+        "status": "received",
+        "timestamp": 1796212094832,
+        "note": "Pedido recibido en sistema, esperando confirmación de cocina."
+      }
+    ]
+  },
+  {
+    "id": "ord_1796211968376_dgzjd",
+    "code": "FT-3776",
+    "customerName": "Juan David",
+    "customerPhone": "567890544",
+    "customerEmail": "dsadadas@gmail.com",
+    "deliveryMethod": "pickup",
+    "items": [
+      {
+        "itemId": "arroz-chaufa",
+        "name": "Arroz chaufa",
+        "category": "CHIFA",
+        "price": 22,
+        "quantity": 1,
+        "prepMinutes": 14,
+        "image": "/src/assets/images/dish_chifa_chaufa_1796208658459.jpg",
+        "isPromo": false
+      }
+    ],
+    "subtotal": 22,
+    "deliveryFee": 0,
+    "total": 22,
+    "status": "received",
+    "estimatedMinutes": 14,
+    "prepStartedAt": null,
+    "prepTargetAt": null,
+    "createdAt": 1796211968376,
+    "updatedAt": 1796211968376,
+    "lastTimeChangeByAdminAt": null,
+    "history": [
+      {
+        "status": "received",
+        "timestamp": 1796211968376,
+        "note": "Pedido recibido en sistema, esperando confirmación de cocina."
+      }
+    ]
+  },
+  {
+    "id": "ord_1796210701876_5qe3z",
+    "code": "FT-3244",
+    "customerName": "Juan David",
+    "customerPhone": "234567890",
+    "customerEmail": "dsadadas@gmail.com",
+    "deliveryMethod": "pickup",
+    "items": [
+      {
+        "itemId": "arroz-chaufa",
+        "name": "Arroz chaufa",
+        "category": "CHIFA",
+        "price": 22,
+        "quantity": 1,
+        "prepMinutes": 14,
+        "image": "/src/assets/images/dish_chifa_chaufa_1796208658459.jpg",
+        "isPromo": false
+      }
+    ],
+    "subtotal": 22,
+    "deliveryFee": 0,
+    "total": 22,
+    "status": "received",
+    "estimatedMinutes": 14,
+    "prepStartedAt": null,
+    "prepTargetAt": null,
+    "createdAt": 1796210701876,
+    "updatedAt": 1796210701876,
+    "lastTimeChangeByAdminAt": null,
+    "history": [
+      {
+        "status": "received",
+        "timestamp": 1796210701876,
+        "note": "Pedido recibido en sistema, esperando confirmación de cocina."
+      }
+    ]
+  },
+  {
+    "id": "ord_1796209112498_p7fhd",
+    "code": "FT-7008",
+    "customerName": "Juan David",
+    "customerPhone": "293938928",
+    "customerEmail": "dsadadas@gmail.com",
+    "deliveryMethod": "pickup",
+    "items": [
+      {
+        "itemId": "promo-duo-brasa",
+        "name": "Dúo Brasa & Chaufa",
+        "category": "PROMOCIÓN",
+        "price": 49.9,
+        "quantity": 1,
+        "prepMinutes": 20,
+        "image": "/src/assets/images/dish_pollo_brasa_1796208661338.jpg",
+        "isPromo": true
+      }
+    ],
+    "subtotal": 49.9,
+    "deliveryFee": 0,
+    "total": 49.9,
+    "status": "delivered",
+    "estimatedMinutes": 20,
+    "prepStartedAt": 1796209321182,
+    "prepTargetAt": 1796209475039,
+    "createdAt": 1796209112498,
+    "updatedAt": 1796209475039,
+    "lastTimeChangeByAdminAt": null,
+    "history": [
+      {
+        "status": "received",
+        "timestamp": 1796209112498,
+        "note": "Pedido recibido en sistema, esperando confirmación de cocina."
+      },
+      {
+        "status": "accepted",
+        "timestamp": 1796209321182,
+        "note": "Pedido aceptado por cocina. Tiempo estimado: 20 min."
+      },
+      {
+        "status": "preparing",
+        "timestamp": 1796209321770,
+        "note": "Cocina comenzó a preparar tu pedido (20 min)."
+      },
+      {
+        "status": "ready",
+        "timestamp": 1796209472144,
+        "note": "Tu pedido está listo para recoger en barra."
+      },
+      {
+        "status": "delivered",
+        "timestamp": 1796209475039,
+        "note": "Pedido entregado con éxito."
+      }
+    ]
+  },
+  {
+    "id": "ord_1796209045045_pq756",
+    "code": "FT-7937",
+    "customerName": "Cliente Demo",
+    "customerPhone": "987654321",
+    "deliveryMethod": "delivery",
+    "deliveryAddress": "Av. José Pardo 610, Miraflores",
+    "deliveryReference": "Recepción edificio",
+    "items": [
+      {
+        "itemId": "arroz-chaufa",
+        "name": "Arroz chaufa",
+        "category": "CHIFA",
+        "price": 22,
+        "quantity": 1,
+        "prepMinutes": 14,
+        "image": "/src/assets/images/dish_chifa_chaufa_1796208658459.jpg",
+        "isPromo": false
+      },
+      {
+        "itemId": "pollo-a-la-brasa",
+        "name": "Pollo a la brasa",
+        "category": "POLLOS Y PARRILLAS",
+        "price": 26,
+        "quantity": 1,
+        "prepMinutes": 18,
+        "image": "/src/assets/images/dish_pollo_brasa_1796208661338.jpg",
+        "isPromo": false
+      }
+    ],
+    "subtotal": 48,
+    "deliveryFee": 5,
+    "total": 53,
+    "status": "ready",
+    "estimatedMinutes": 18,
+    "prepStartedAt": 1796209055229,
+    "prepTargetAt": 1796210663187,
+    "createdAt": 1796209045045,
+    "updatedAt": 1796210663187,
+    "lastTimeChangeByAdminAt": null,
+    "history": [
+      {
+        "status": "received",
+        "timestamp": 1796209045045,
+        "note": "Pedido recibido en sistema, esperando confirmación de cocina."
+      },
+      {
+        "status": "accepted",
+        "timestamp": 1796209055229,
+        "note": "Pedido aceptado por cocina. Tiempo estimado: 18 min."
+      },
+      {
+        "status": "preparing",
+        "timestamp": 1796209324385,
+        "note": "Cocina comenzó a preparar tu pedido (18 min)."
+      },
+      {
+        "status": "ready",
+        "timestamp": 1796210663187,
+        "note": "Tu pedido está listo y saliendo con el repartidor."
+      }
+    ]
+  }
+]
